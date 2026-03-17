@@ -51,7 +51,7 @@ for (let i = 0; i < 5; i++) {
 
 // ==========================================
 for (let i = 1; i <= 8; i++) {
-    console.log("INV-000"+ i);
+    console.log("INV-000" + i);
 }
 // ==========================================
 // Opdracht 4. Schrijf een for-loop die van 9 tot en met 18 loopt en de uren logt.
@@ -76,11 +76,11 @@ for (let i = 1; i <= 8; i++) {
 for (let i = 9; i <= 18; i++) {
     if (i === 10 || i === 14) {
         console.log(i + ":00 Koffiepauze!");
-    }else if (i === 12 ) {
+    } else if (i === 12) {
         console.log(i + ":00 Lunchpauze!");
-    }else if (i === 17 ) {
+    } else if (i === 17) {
         console.log(i + ":00 Bijna klaar...");
-    }else {
+    } else {
         console.log(i + ":00");
     }
 }
@@ -101,10 +101,20 @@ for (let i = 9; i <= 18; i++) {
 // >> 9
 // ==========================================
 
+for (let i = 0; i <= 9; i++) {
+    if (i <= 2) {
+        console.log(i);
+    } else if (i <= 5) {
+        console.log("> " + i);
+    } else {
+        console.log(">> " + i);
+    }
+}
 
 // ==========================================
 // Opdracht 6 (BONUS). Schrijf een for-loop die van 0 tot 100 loopt en de getallen print.
 // Echter, voor veelvouden van 3 print je "Fizz" in plaats van het nummer, en voor veelvouden van 5 print je "Buzz". Voor getallen die zowel een veelvoud van 3 als van 5 zijn, print je "FizzBuzz".
+
 
 // Verwachte uitkomsten:
 // 1
